@@ -1,0 +1,7 @@
+Lib/*
+Lib/**
+Include/
+etc/
+Scripts/
+share/
+pyvenv.cfg
